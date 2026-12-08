@@ -1,0 +1,42 @@
+{
+  "model": "transformer",
+  "seed": 2026,
+  "split": "validation",
+  "beam_width": 1,
+  "alpha": 0.6,
+  "max_length": 80,
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "data_revision": "4589883f3d09d4ef6361784e03f0ead219836469",
+  "checkpoint": "runs/transformer/best_seed2026/best.pt",
+  "checkpoint_sha256": "f5525c1c0bbf5eaed7e9396b18d36f9f9a23120ab322be561507ec668d8c77d5",
+  "batch_size": 1,
+  "checkpoint_load_seconds": 0.19224079998093657,
+  "device": "cuda",
+  "timing_repeats": 1,
+  "timing_scope": "model generation including encode/decode; excludes loading, tokenization, metrics",
+  "attention_eos_policy": "include generated EOS; source includes BOS and EOS, never PAD",
+  "model_setup_seconds": 1.0881125000014435,
+  "warmup_seconds": 2.1956028999993578,
+  "generation_seconds_repeats": [
+    379.0620154000062
+  ],
+  "generation_seconds": 379.0620154000062,
+  "milliseconds_per_sentence": 373.82841755424676,
+  "mean_generated_length": 12.690335305719922,
+  "generated_reference_length_ratio": 0.9669371806432221,
+  "unfinished_fraction": 0.0,
+  "prediction_sha256": "e5d1e51301882dc556714fafeb73db509de9860d49a942192c5abdb9a6423558",
+  "decoding_implementation": {
+    "name": "original beam search with proven optimistic upper bound termination",
+    "path": "outputs/final_evaluation/decode_equivalent_candidate.py",
+    "sha256": "17506b0648fb08b7c820a8121826b1e8214390cbee5b8e1fb41111d929eae3a1",
+    "original_sha256": "a2467c1d52d733ff48e27f7097922593d4f55ac293be0c0192f66a9a1f8c9345",
+    "approved_at": "2026-12-06T20:33:41+0800",
+    "authorization": "User explicitly selected adoption after reviewing 72 exact checkpoint comparisons and 815 contract cases",
+    "hyperparameters_changed": false,
+    "model_changed": false,
+    "applies_to": "all final test conditions; all subsequent validation conditions",
+    "review": "BEAM_EQUIVALENCE_REVIEW.md"
+  },
+  "evaluation_worker_sha256": "143d0815d9e639f564db91e844ae6b00afc4d48730925da3eb0f6adc864c421c"
+}

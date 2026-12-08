@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "conditions": [
+    {
+      "id": "G1",
+      "beam_width": 1,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "G1",
+      "beam_width": 3,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "G1",
+      "beam_width": 5,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "A1",
+      "beam_width": 1,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": true
+    },
+    {
+      "id": "A1",
+      "beam_width": 3,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "A1",
+      "beam_width": 5,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "T1",
+      "beam_width": 1,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "T1",
+      "beam_width": 3,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "T1",
+      "beam_width": 5,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "G4",
+      "beam_width": 1,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "A2",
+      "beam_width": 1,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    },
+    {
+      "id": "T4",
+      "beam_width": 1,
+      "status": "PASS",
+      "bleu_rouge_recomputed": true,
+      "bertscore_mean_verified": true,
+      "bert_rescored": false,
+      "attention_checked": false
+    }
+  ],
+  "protected_files_checked": 222,
+  "changed_protected_files": [],
+  "test_samples": 1000,
+  "same_test_order_reference_vocab": true,
+  "no_test_based_selection": "frozen_plan and protocol identities checked; selection fixed before test",
+  "reference_leakage_review": "generation tensors derive only src_ids and lengths; references enter metrics after generation",
+  "bertscore_limit": "verified actual loader config, library defaults, revision, per-sentence values and mean; no redundant full rescoring"
+}

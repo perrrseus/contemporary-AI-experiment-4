@@ -1,0 +1,35 @@
+model:
+  type: transformer
+  d_model: 256
+  heads: 4
+  encoder_layers: 2
+  decoder_layers: 2
+  ff_dim: 512
+  dropout: 0.3
+training:
+  seed: 42
+  lr: 0.0003
+  batch_size: 64
+  max_epochs: 30
+  min_epochs: 10
+  patience: 5
+  grad_clip: 1.0
+  checkpoint_every: 100
+  num_workers: 0
+  teacher_forcing: 1.0
+  precision: fp32
+  device: cuda
+data:
+  path: data/processed
+decoding:
+  alpha: 0.6
+  max_length: null
+selection:
+  purpose: dropout
+  validation_only: true
+  candidate_runs:
+  - runs/transformer/lr3e-4_drop0.2_seed42
+  - runs/transformer/lr1e-4_drop0.2_seed42
+  selected_best_metric:
+    bleu4: 37.299050903016635
+    loss: 1.7891860959783243

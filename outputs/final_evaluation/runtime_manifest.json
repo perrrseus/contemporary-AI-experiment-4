@@ -1,0 +1,19 @@
+{
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda_runtime": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_threads": 16,
+  "versions": {
+    "sacrebleu": "2.6.0",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "transformers": "4.57.6",
+    "sacremoses": "0.2.0",
+    "numpy": "2.4.0",
+    "matplotlib": "3.10.8"
+  },
+  "nvidia_smi": "NVIDIA GeForce RTX 4060 Laptop GPU, 616.56, 8188 MiB"
+}

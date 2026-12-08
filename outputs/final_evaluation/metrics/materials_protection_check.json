@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "original_final_evaluation_files_checked": 220,
+  "changed_original_files": [],
+  "reviewed_case_count": 30,
+  "train_test_exact_pair_overlap": 0,
+  "validation_test_exact_pair_overlap": 0,
+  "visual_inspection": [
+    "training_curves",
+    "validation_bleu",
+    "validation_bleu_time",
+    "parameter_comparison",
+    "model_comparison",
+    "beam_comparison",
+    "length_group_comparison",
+    "attention_heatmap_success",
+    "attention_heatmap_failure",
+    "beam_comparison_audited"
+  ],
+  "scope": "No inference, training, or full BERTScore recomputation. Exact-pair overlap is not semantic near-duplicate detection."
+}

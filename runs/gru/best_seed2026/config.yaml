@@ -1,0 +1,32 @@
+model:
+  type: gru
+  embedding_dim: 256
+  hidden_dim: 512
+  num_layers: 1
+  dropout: 0.2
+training:
+  seed: 2026
+  lr: 0.001
+  batch_size: 64
+  max_epochs: 30
+  min_epochs: 10
+  patience: 5
+  grad_clip: 1.0
+  checkpoint_every: 100
+  num_workers: 0
+  teacher_forcing: 1.0
+  precision: fp32
+  device: cuda
+data:
+  path: data/processed
+decoding:
+  alpha: 0.6
+  max_length: null
+selection:
+  purpose: repeat
+  validation_only: true
+  candidate_runs:
+  - runs/gru/lr1e-3_drop0.2_seed42
+  selected_best_metric:
+    bleu4: 18.224298794703746
+    loss: 2.5155187488817465

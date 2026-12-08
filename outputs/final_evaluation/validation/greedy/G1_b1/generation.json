@@ -1,0 +1,29 @@
+{
+  "model": "gru",
+  "seed": 42,
+  "split": "validation",
+  "beam_width": 1,
+  "alpha": 0.6,
+  "max_length": 80,
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "data_revision": "4589883f3d09d4ef6361784e03f0ead219836469",
+  "checkpoint": "runs/gru/lr1e-3_drop0.2_seed42/best.pt",
+  "checkpoint_sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f",
+  "batch_size": 1,
+  "checkpoint_load_seconds": 0.17552690001321025,
+  "device": "cuda",
+  "timing_repeats": 1,
+  "timing_scope": "model generation including encode/decode; excludes loading, tokenization, metrics",
+  "attention_eos_policy": "include generated EOS; source includes BOS and EOS, never PAD",
+  "model_setup_seconds": 1.4786451999971177,
+  "warmup_seconds": 2.244494600017788,
+  "generation_seconds_repeats": [
+    193.25267270000768
+  ],
+  "generation_seconds": 193.25267270000768,
+  "milliseconds_per_sentence": 190.58448984221664,
+  "mean_generated_length": 13.28698224852071,
+  "generated_reference_length_ratio": 1.0123985572587917,
+  "unfinished_fraction": 0.0,
+  "prediction_sha256": "f932ee66900fb413c390188d8aa8149590e38755a93fc7061be05d539d0800f9"
+}

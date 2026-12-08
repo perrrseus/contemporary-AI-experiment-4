@@ -1,0 +1,7 @@
+{
+  "stderr": "outputs/suite/recovery_20261205_133351.err.log",
+  "started_at": "2026-12-05T13:33:51.4337221+08:00",
+  "pid": 15088,
+  "stdout": "outputs/suite/recovery_20261205_133351.log",
+  "resume_global_step": 11804
+}

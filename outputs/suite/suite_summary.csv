@@ -1,0 +1,11 @@
+id,run_name,model,learning_rate,dropout,seed,best_epoch,best_validation_bleu4,training_time_seconds,status,checkpoint,error
+G1,lr1e-3_drop0.2_seed42,gru,0.001,0.2,42,19,18.224298794703746,3905.288051499985,early_stopped,runs\gru\lr1e-3_drop0.2_seed42\best.pt,
+G2,lr3e-4_drop0.2_seed42,gru,0.0003,0.2,42,29,17.27151822366538,9619.918961799778,completed,runs\gru\lr3e-4_drop0.2_seed42\best.pt,
+G3,selected_lr_drop0.3_seed42,gru,0.001,0.3,42,10,17.400069641931694,4097.8962649000005,early_stopped,runs\gru\selected_lr_drop0.3_seed42\best.pt,
+T1,lr3e-4_drop0.2_seed42,transformer,0.0003,0.2,42,25,37.299050903016635,15877.049126700005,early_stopped,runs\transformer\lr3e-4_drop0.2_seed42\best.pt,
+T2,lr1e-4_drop0.2_seed42,transformer,0.0001,0.2,42,30,35.94601192217952,11998.086623799994,completed,runs\transformer\lr1e-4_drop0.2_seed42\best.pt,
+T3,selected_lr_drop0.3_seed42,transformer,0.0003,0.3,42,30,36.37634832993623,15537.747717899998,completed,runs\transformer\selected_lr_drop0.3_seed42\best.pt,
+A1,best_gru_seed42,gru_attention,0.001,0.2,42,13,32.67232226492287,5469.242959999989,early_stopped,runs\gru_attention\best_gru_seed42\best.pt,
+G4,best_seed2026,gru,0.001,0.2,2026,22,19.446451665547677,7891.640295999998,early_stopped,runs\gru\best_seed2026\best.pt,
+T4,best_seed2026,transformer,0.0003,0.2,2026,17,36.78766574207288,11556.751459300009,early_stopped,runs\transformer\best_seed2026\best.pt,
+A2,best_seed2026,gru_attention,0.001,0.2,2026,13,32.62480464296828,5919.049958399992,early_stopped,runs\gru_attention\best_seed2026\best.pt,

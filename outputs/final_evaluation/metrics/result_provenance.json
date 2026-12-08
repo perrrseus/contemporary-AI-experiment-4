@@ -1,0 +1,68 @@
+[
+  {
+    "metrics": "outputs/final_evaluation/predictions/greedy/G1_b1/metrics.json",
+    "sha256": "28ad30fc474301d974249fe1581f1ed16da31b06744fc3ecfbe111af7633eaf7",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/beam/G1_b3/metrics.json",
+    "sha256": "7dc9702a213654c4ea8eb6a727611423604d65f09f9dd4348d34d9d79e6318be",
+    "timing_recovery": {
+      "path": "outputs/final_evaluation/predictions/beam/G1_b3/timing_recovery.json",
+      "sha256": "e8e4071d36717546cfe20929c817affab58f02da82b2c57419ce971db4ad9e98",
+      "replaced_indices": [
+        0
+      ]
+    }
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/beam/G1_b5/metrics.json",
+    "sha256": "735bf8278635e5dcd5f6cb98160869be496d679af94c8b2f6c13cc0a0108ef96",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/greedy/A1_b1/metrics.json",
+    "sha256": "5287523dbca2c1551445ecb1186eca911d0bcebca219e5a13d5629eefa509683",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/beam/A1_b3/metrics.json",
+    "sha256": "385380509d87bf4becb010638bb74ab99c9260a747c5dab207eae7de02e71729",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/beam/A1_b5/metrics.json",
+    "sha256": "75624893bf1fe243a2e2eabb085cbe2ebbb717dc7fa34580a3cf859384299b1f",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/greedy/T1_b1/metrics.json",
+    "sha256": "082ed9655207ed9c1789b6ffc6b0916b18b032d0294c23808cb6e8655b647919",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/beam/T1_b3/metrics.json",
+    "sha256": "2af188cd0b61937b11bf65f2036d4006e95ba81329102c6af6f0c8fb926edfe8",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/beam/T1_b5/metrics.json",
+    "sha256": "c27852d0232296c775e76bfd3dea94dd378c9c906f7c3795b25378fb080387c9",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/greedy/G4_b1/metrics.json",
+    "sha256": "9808b2a194d840b51083bdd4a61e24738e745922ca38f3a2507dc348677f55e1",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/greedy/A2_b1/metrics.json",
+    "sha256": "54faf4bad32f802b301062440ae77f80ace5483f9e295d838d2b63a8c1591506",
+    "timing_recovery": null
+  },
+  {
+    "metrics": "outputs/final_evaluation/predictions/greedy/T4_b1/metrics.json",
+    "sha256": "a53f79b5b4783645d1ee7d11a776f39355540b5d03fc062fb1f6aec0c6be3c96",
+    "timing_recovery": null
+  }
+]

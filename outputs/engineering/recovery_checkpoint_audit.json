@@ -1,0 +1,85 @@
+{
+  "best.prev.pt": {
+    "valid": true,
+    "kind": "best",
+    "epoch": null,
+    "next_batch": null,
+    "global_step": null,
+    "history_epochs": 0,
+    "best_epoch": 22,
+    "best_metric": {
+      "bleu4": 37.14842665332951,
+      "loss": 1.744992398263489
+    },
+    "tensor_bytes": 31538500
+  },
+  "best.pt": {
+    "valid": true,
+    "kind": "best",
+    "epoch": null,
+    "next_batch": null,
+    "global_step": null,
+    "history_epochs": 0,
+    "best_epoch": 25,
+    "best_metric": {
+      "bleu4": 37.299050903016635,
+      "loss": 1.7891860959783243
+    },
+    "tensor_bytes": 31538500
+  },
+  "latest.prev.pt": {
+    "valid": true,
+    "kind": "latest",
+    "epoch": 26,
+    "next_batch": 350,
+    "global_step": 11700,
+    "history_epochs": 25,
+    "best_epoch": 25,
+    "best_metric": {
+      "bleu4": 37.299050903016635,
+      "loss": 1.7891860959783243
+    },
+    "tensor_bytes": 126159440
+  },
+  "latest.pt": {
+    "valid": true,
+    "kind": "latest",
+    "epoch": 26,
+    "next_batch": 454,
+    "global_step": 11804,
+    "history_epochs": 25,
+    "best_epoch": 25,
+    "best_metric": {
+      "bleu4": 37.299050903016635,
+      "loss": 1.7891860959783243
+    },
+    "tensor_bytes": 126159440
+  },
+  "G1": {
+    "valid": true,
+    "status": "early_stopped",
+    "best_metric": {
+      "bleu4": 18.224298794703746,
+      "loss": 2.5155187488817465
+    },
+    "best_epoch": 19
+  },
+  "G2": {
+    "valid": true,
+    "status": "completed",
+    "best_metric": {
+      "bleu4": 17.27151822366538,
+      "loss": 2.47783593661358
+    },
+    "best_epoch": 29
+  },
+  "G3": {
+    "valid": true,
+    "status": "early_stopped",
+    "best_metric": {
+      "bleu4": 17.400069641931694,
+      "loss": 2.3917947169073366
+    },
+    "best_epoch": 10
+  }
+}

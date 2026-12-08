@@ -1,0 +1,41 @@
+{
+  "model": "gru",
+  "seed": 42,
+  "split": "validation",
+  "beam_width": 3,
+  "alpha": 0.6,
+  "max_length": 80,
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "data_revision": "4589883f3d09d4ef6361784e03f0ead219836469",
+  "checkpoint": "runs/gru/lr1e-3_drop0.2_seed42/best.pt",
+  "checkpoint_sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f",
+  "batch_size": 1,
+  "checkpoint_load_seconds": 0.17670509999152273,
+  "device": "cuda",
+  "timing_repeats": 1,
+  "timing_scope": "model generation including encode/decode; excludes loading, tokenization, metrics",
+  "attention_eos_policy": "include generated EOS; source includes BOS and EOS, never PAD",
+  "model_setup_seconds": 1.5065346000192221,
+  "warmup_seconds": 2.927072799997404,
+  "generation_seconds_repeats": [
+    777.6804196000157
+  ],
+  "generation_seconds": 777.6804196000157,
+  "milliseconds_per_sentence": 766.9432145956763,
+  "mean_generated_length": 12.86094674556213,
+  "generated_reference_length_ratio": 0.9799368800721371,
+  "unfinished_fraction": 0.0,
+  "prediction_sha256": "68d909f02dc84e3f26b567f1bb6c801a6d955ff5fe55fd69660126dbb378575f",
+  "decoding_implementation": {
+    "name": "original beam search with proven optimistic upper bound termination",
+    "path": "outputs/final_evaluation/decode_equivalent_candidate.py",
+    "sha256": "17506b0648fb08b7c820a8121826b1e8214390cbee5b8e1fb41111d929eae3a1",
+    "original_sha256": "a2467c1d52d733ff48e27f7097922593d4f55ac293be0c0192f66a9a1f8c9345",
+    "approved_at": "2026-12-06T20:33:41+0800",
+    "authorization": "User explicitly selected adoption after reviewing 72 exact checkpoint comparisons and 815 contract cases",
+    "hyperparameters_changed": false,
+    "model_changed": false,
+    "applies_to": "all final test conditions; all subsequent validation conditions",
+    "review": "BEAM_EQUIVALENCE_REVIEW.md"
+  }
+}

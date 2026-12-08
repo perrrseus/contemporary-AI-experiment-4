@@ -1,0 +1,118 @@
+{
+  "suite_status": "completed",
+  "updated_at": "2026-12-06T06:15:24+0800",
+  "counts": {
+    "completed": 3,
+    "early_stopped": 7,
+    "running": 0,
+    "pending": 0,
+    "failed": 0,
+    "paused": 0
+  },
+  "run_errors": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "csv_rows": 10,
+  "json_csv_issues": [],
+  "historical_errors": 1,
+  "source_hash_checks": {
+    "code\\models\\__init__.py": true,
+    "code\\models\\attention.py": true,
+    "code\\models\\gru.py": true,
+    "code\\models\\gru_attention.py": true,
+    "code\\models\\transformer.py": true,
+    "code\\train.py": true,
+    "code\\checkpoint.py": true,
+    "code\\data.py": true,
+    "code\\decode.py": true,
+    "code\\metrics.py": true,
+    "code\\sampler.py": true,
+    "code\\select_config.py": true,
+    "code\\utils.py": true,
+    "code\\configs\\experiments.yaml": true,
+    "code\\configs\\gru.yaml": true,
+    "code\\configs\\gru_attention.yaml": true,
+    "code\\configs\\transformer.yaml": true
+  },
+  "changed_from_original_summary": {
+    "code\\checkpoint.py": {
+      "old": "c5e72889f09f11407088f950854d542e2cf4b3541f6114ad4f88209169ca0403",
+      "new": "a5adcd35543fe1b93a1eeaca6aa293b8b22c705c97f8a04f42da0c34975b22a0"
+    }
+  },
+  "migration_matches_changes": true,
+  "migration_matches_embedded": true,
+  "scheduler_old_matches": true,
+  "scheduler_new_matches": true,
+  "checkpoint_old_matches": true,
+  "train_backup_unchanged": true,
+  "unchanged_source_count": 16,
+  "historical_completed_file_hash_checks": {
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\best.prev.pt": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\best.pt": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\config.yaml": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\latest.prev.pt": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\latest.pt": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\metrics.csv": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\parameters.json": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\parameter_alignment.json": true,
+    "runs\\gru\\lr1e-3_drop0.2_seed42\\train.log": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\best.prev.pt": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\best.pt": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\config.yaml": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\latest.prev.pt": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\latest.pt": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\metrics.csv": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\parameters.json": true,
+    "runs\\gru\\lr3e-4_drop0.2_seed42\\train.log": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\best.prev.pt": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\best.pt": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\config.yaml": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\latest.prev.pt": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\latest.pt": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\metrics.csv": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\parameters.json": true,
+    "runs\\gru\\selected_lr_drop0.3_seed42\\train.log": true
+  },
+  "stop_exists": false,
+  "recovery_stderr_bytes": 0,
+  "recovery_log_final_line": "SUITE completed: all 10 experiments. outputs/suite/suite_summary.json",
+  "selected_checks": {
+    "gru": {
+      "expected_id": "G1",
+      "run_exists": true,
+      "checkpoint_exists": true,
+      "run_path_matches": true,
+      "checkpoint_path_matches": true,
+      "config_matches_record": true,
+      "sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f"
+    },
+    "transformer": {
+      "expected_id": "T1",
+      "run_exists": true,
+      "checkpoint_exists": true,
+      "run_path_matches": true,
+      "checkpoint_path_matches": true,
+      "config_matches_record": true,
+      "sha256": "e1821e3301a8f235c072d7ce8928e2c80e445d9adf0b943e440c627d33ea9ee0"
+    },
+    "gru_attention": {
+      "expected_id": "A1",
+      "run_exists": true,
+      "checkpoint_exists": true,
+      "run_path_matches": true,
+      "checkpoint_path_matches": true,
+      "config_matches_record": true,
+      "sha256": "a09668a84fb7ff1feead4450cc2e41c915d4356b2f5bb3da4510b6e475efcbc9"
+    }
+  }
+}

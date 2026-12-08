@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "max_length": 80,
+  "alpha": 0.6,
+  "conditions": [
+    {
+      "model": "gru",
+      "checkpoint_sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f",
+      "beam_width": 1,
+      "seed": 42
+    },
+    {
+      "model": "gru",
+      "checkpoint_sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f",
+      "beam_width": 3,
+      "seed": 42
+    },
+    {
+      "model": "gru",
+      "checkpoint_sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f",
+      "beam_width": 5,
+      "seed": 42
+    },
+    {
+      "model": "gru_attention",
+      "checkpoint_sha256": "a09668a84fb7ff1feead4450cc2e41c915d4356b2f5bb3da4510b6e475efcbc9",
+      "beam_width": 1,
+      "seed": 42
+    },
+    {
+      "model": "gru_attention",
+      "checkpoint_sha256": "a09668a84fb7ff1feead4450cc2e41c915d4356b2f5bb3da4510b6e475efcbc9",
+      "beam_width": 3,
+      "seed": 42
+    },
+    {
+      "model": "gru_attention",
+      "checkpoint_sha256": "a09668a84fb7ff1feead4450cc2e41c915d4356b2f5bb3da4510b6e475efcbc9",
+      "beam_width": 5,
+      "seed": 42
+    },
+    {
+      "model": "transformer",
+      "checkpoint_sha256": "e1821e3301a8f235c072d7ce8928e2c80e445d9adf0b943e440c627d33ea9ee0",
+      "beam_width": 1,
+      "seed": 42
+    },
+    {
+      "model": "transformer",
+      "checkpoint_sha256": "e1821e3301a8f235c072d7ce8928e2c80e445d9adf0b943e440c627d33ea9ee0",
+      "beam_width": 3,
+      "seed": 42
+    },
+    {
+      "model": "transformer",
+      "checkpoint_sha256": "e1821e3301a8f235c072d7ce8928e2c80e445d9adf0b943e440c627d33ea9ee0",
+      "beam_width": 5,
+      "seed": 42
+    }
+  ],
+  "validation_evidence": [
+    {
+      "path": "outputs/final_evaluation/validation/greedy/G1_b1/metrics.json",
+      "sha256": "879ebff5c976aa1dce8e5fec0b61698d5c2ab3ac63ce193f76cd385962415cbb"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/beam/G1_b3/metrics.json",
+      "sha256": "a6f823b92cb1ab6daba5350a3cbe05e008dfb0464349c1e4746b8743ccef591c"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/beam/G1_b5/metrics.json",
+      "sha256": "9be340462c1f7d4021bfdaf9f92132a7cb953af2d951577cdc9ffa6f05f79b25"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/greedy/A1_b1/metrics.json",
+      "sha256": "c4a3173d58bffce75315b3d018b0b571d7722a62863055b12309e2d0d308386a"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/beam/A1_b3/metrics.json",
+      "sha256": "e89727bddd6d82765343d48459f1116e3100a7da5d9fc5620a06879d4e2eb665"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/beam/A1_b5/metrics.json",
+      "sha256": "e5a9ed45286ed948a9b726362fe59dba800d3b8c8d1a1eb8afbea770da97f770"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/greedy/T1_b1/metrics.json",
+      "sha256": "e38f60aae4205625efe9a4c0e68e642e513817af5cb4f3496bdac011c0b193bf"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/beam/T1_b3/metrics.json",
+      "sha256": "a7beef2ead8338cb7be08874764e1456231fd48cd0fae036980eeea4e5f9534d"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/beam/T1_b5/metrics.json",
+      "sha256": "a801e9975efb32f75dc978afc6141ec9537c07fb3713a93826e031c4c9ec66b8"
+    }
+  ],
+  "recommended_width_by_validation": {
+    "gru": 5,
+    "transformer": 5,
+    "gru_attention": 5
+  }
+}

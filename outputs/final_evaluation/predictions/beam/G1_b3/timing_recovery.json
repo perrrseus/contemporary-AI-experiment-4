@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "original_metrics_sha256": "7dc9702a213654c4ea8eb6a727611423604d65f09f9dd4348d34d9d79e6318be",
+  "prediction_sha256": "ea7a9d62a8cbab2530951daabed3ddb582675120925a252fb4c50893170de1e1",
+  "checkpoint_sha256": "99e83897e707ccbce021b40b464946cb196f467b53995d961d378be4de931e1f",
+  "decoding_implementation": {
+    "name": "original beam search with proven optimistic upper bound termination",
+    "path": "outputs/final_evaluation/decode_equivalent_candidate.py",
+    "sha256": "17506b0648fb08b7c820a8121826b1e8214390cbee5b8e1fb41111d929eae3a1",
+    "original_sha256": "a2467c1d52d733ff48e27f7097922593d4f55ac293be0c0192f66a9a1f8c9345",
+    "approved_at": "2026-12-06T20:33:41+0800",
+    "authorization": "User explicitly selected adoption after reviewing 72 exact checkpoint comparisons and 815 contract cases",
+    "hyperparameters_changed": false,
+    "model_changed": false,
+    "applies_to": "all final test conditions; all subsequent validation conditions",
+    "review": "BEAM_EQUIVALENCE_REVIEW.md"
+  },
+  "script_sha256": "8d5e0e52366c9464de7b2e8f1046b4fc2770816f0b8ed0108d715810975f46e9",
+  "replacements": [
+    {
+      "repeat_index": 0,
+      "elapsed_seconds": 756.2152520999953,
+      "start_unix": 1796651524.9207382,
+      "end_unix": 1796652281.1359968,
+      "heartbeat_gaps": [],
+      "outputs_match": true
+    }
+  ],
+  "scope": "Same complete test split, batch1, CUDA, same decoder and 5-sentence warmup; only invalid repeats replaced. Scores and original files retained."
+}

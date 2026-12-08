@@ -1,0 +1,12 @@
+{
+  "name": "original beam search with proven optimistic upper bound termination",
+  "path": "outputs/final_evaluation/decode_equivalent_candidate.py",
+  "sha256": "17506b0648fb08b7c820a8121826b1e8214390cbee5b8e1fb41111d929eae3a1",
+  "original_sha256": "a2467c1d52d733ff48e27f7097922593d4f55ac293be0c0192f66a9a1f8c9345",
+  "approved_at": "2026-12-06T20:33:41+0800",
+  "authorization": "User explicitly selected adoption after reviewing 72 exact checkpoint comparisons and 815 contract cases",
+  "hyperparameters_changed": false,
+  "model_changed": false,
+  "applies_to": "all final test conditions; all subsequent validation conditions",
+  "review": "BEAM_EQUIVALENCE_REVIEW.md"
+}

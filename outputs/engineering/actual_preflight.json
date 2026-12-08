@@ -1,0 +1,59 @@
+{
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "executable": ".venv-gpu/Scripts/python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cu128",
+  "torch_cuda_build": "12.8",
+  "cuda_available": true,
+  "vocabulary_provenance": {
+    "kind": "prepared Multi30k vocabularies",
+    "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7"
+  },
+  "source_vocab_size": 8025,
+  "target_vocab_size": 6225,
+  "parameters": {
+    "gru": {
+      "embedding": 3648000,
+      "body": 2365440,
+      "output": 1731153,
+      "total": 7744593
+    },
+    "transformer": {
+      "embedding": 3648000,
+      "body": 2636800,
+      "output": 1599825,
+      "total": 7884625
+    },
+    "gru_attention": {
+      "embedding": 3648000,
+      "body": 2365440,
+      "output": 1862225,
+      "total": 7875665
+    }
+  },
+  "base_relative_difference": 0.018081260048139394,
+  "attention_extra_parameters": 131072,
+  "versions": {
+    "numpy": "2.4.0",
+    "torch": "2.11.0+cu128",
+    "PyYAML": "6.0.3",
+    "pytest": "9.1.1",
+    "matplotlib": "3.10.8",
+    "sacremoses": "0.2.0",
+    "sacrebleu": "2.6.0",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "transformers": "4.57.6",
+    "datasets": "5.0.1",
+    "huggingface-hub": "0.36.2",
+    "filelock": "3.25.2"
+  },
+  "bert_backbone_weights_loaded": false,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "total_memory": 8585216000
+  },
+  "gpu_operation_ok": true,
+  "bert_dependencies_importable": true,
+  "bert_default_layer": 18
+}

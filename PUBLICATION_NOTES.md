@@ -1,0 +1,13 @@
+# Publication and evidence boundaries
+
+This release is a curated copy of the P4 project. Original local experimental files are retained unchanged. Core code, model/training settings, run metrics and figures are unchanged. Six run configuration copies only normalize machine paths in selection provenance; their model, training, data and decoding settings are identical. Markdown source links are normalized for GitHub. Machine-specific absolute paths in evidence copies are replaced by project-relative paths or `[LOCAL_PATH]`; experimental values and conclusions are unchanged. PUBLICATION_MANIFEST.json records original and published SHA-256 for every copied file. Historical manifests inside reports refer to original local evidence; use the publication manifest for the distributed copies.
+
+Only config.yaml, metrics.csv, parameters.json and parameter_alignment.json are included from runs/. No checkpoint, training state, full dataset, full prediction corpus, environment, cache, credentials, backup or temporary execution logs are distributed. Small translation case excerpts and attention figures are retained as analysis evidence. Course assignment PDF and Word template are omitted because redistribution permission and personal metadata were not established.
+
+Historical engineering reports describe their own audit date and may say final evaluation was pending. The current state is documented in README.md and outputs/final_evaluation/FINAL_TECHNICAL_AUDIT.md. Historical links to weights, data, backups, logs or full predictions describe intentionally local-only evidence and cannot be followed in this public release. Full independent rescoring needs separately obtained data and original predictions or newly reproduced runs; the public release supports inspection of code, configurations, metrics, provenance and report conclusions, but does not claim that omitted artifacts can be reconstructed from hashes.
+
+The outputs/final_evaluation scripts preserve the original execution and audit workflow, including frozen identities and local-environment assumptions. For a new reproduction use the code/ entry points and create fresh data, runs and protocols; archived protocols identify the original weights. Archive the shipped outputs and runs first when preparing a fresh training checkout. Do not run historical audit scripts expecting excluded data and weights to exist.
+
+No training, translation generation, Beam Search or dataset evaluation was executed during publication. Existing test records are historical evidence, not tests rerun for this release. No license for third-party datasets, pretrained weights or course documents is granted by publication.
+
+

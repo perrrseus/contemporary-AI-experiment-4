@@ -1,0 +1,39 @@
+{
+  "time": 1796448776.0241,
+  "allowed_changes": {
+    "code\\checkpoint.py": {
+      "old": "c5e72889f09f11407088f950854d542e2cf4b3541f6114ad4f88209169ca0403",
+      "new": "a5adcd35543fe1b93a1eeaca6aa293b8b22c705c97f8a04f42da0c34975b22a0"
+    }
+  },
+  "scheduler": {
+    "old": "fc7d859370c7b1619963d048bc9088fbab5171db4ed9146f21f34b4f942ee2b6",
+    "new": "2392895b12541284724005ff440249d92645c36c277d4c6b2f24276819904b95"
+  },
+  "unchanged": [
+    "code\\models\\__init__.py",
+    "code\\models\\attention.py",
+    "code\\models\\gru.py",
+    "code\\models\\gru_attention.py",
+    "code\\models\\transformer.py",
+    "code\\train.py",
+    "code\\data.py",
+    "code\\decode.py",
+    "code\\metrics.py",
+    "code\\sampler.py",
+    "code\\select_config.py",
+    "code\\utils.py",
+    "code\\configs\\experiments.yaml",
+    "code\\configs\\gru.yaml",
+    "code\\configs\\gru_attention.yaml",
+    "code\\configs\\transformer.yaml"
+  ],
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "scope": "bounded unpickler, verified atomic save, bounded retry, audited previous-checkpoint fallback only",
+  "tests": [
+    "25 passed",
+    "7 passed",
+    "real T1 CUDA bitwise resume and 20 save/load stress iterations passed"
+  ],
+  "original_summary": "recovery_backup/outputs/suite/suite_summary.json"
+}

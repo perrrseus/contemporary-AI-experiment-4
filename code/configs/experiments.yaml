@@ -1,0 +1,16 @@
+# Declarative budget only. Nothing automatically executes this list.
+budget: 10
+search_seed: 42
+repeat_seed: 2026
+runs:
+  - {id: G1, model: gru, run_name: lr1e-3_drop0.2_seed42, lr: 0.001, dropout: 0.2}
+  - {id: G2, model: gru, run_name: lr3e-4_drop0.2_seed42, lr: 0.0003, dropout: 0.2}
+  - {id: G3, model: gru, run_name: selected_lr_drop0.3_seed42, select_from: [G1, G2], purpose: dropout}
+  - {id: T1, model: transformer, run_name: lr3e-4_drop0.2_seed42, lr: 0.0003, dropout: 0.2}
+  - {id: T2, model: transformer, run_name: lr1e-4_drop0.2_seed42, lr: 0.0001, dropout: 0.2}
+  - {id: T3, model: transformer, run_name: selected_lr_drop0.3_seed42, select_from: [T1, T2], purpose: dropout}
+  - {id: A1, model: gru_attention, run_name: best_gru_seed42, select_from: [G1, G2, G3], purpose: attention}
+  - {id: G4, model: gru, run_name: best_seed2026, select_best_from: [G1, G2, G3], purpose: repeat}
+  - {id: T4, model: transformer, run_name: best_seed2026, select_best_from: [T1, T2, T3], purpose: repeat}
+  - {id: A2, model: gru_attention, run_name: best_seed2026, select_from: [A1], purpose: repeat}
+

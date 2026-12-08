@@ -1,0 +1,98 @@
+[
+  {
+    "sample_id": "test:203",
+    "shape": [
+      14,
+      15
+    ],
+    "output": "outputs/final_evaluation/visualizations/attention_heatmap_success.png",
+    "role": "success",
+    "selection_reason": "完整保留人物、白绳和晴天信息，普通GRU错误生成狗和牵引绳。",
+    "prediction_sha256": "a06bfc4d091b5de4aa4fcd99f582745b17cbb0639cf1d3b556e7b6761ed2565e",
+    "image_sha256": "f233e448066d6f76d8560ac6095555f3c2afe2f9ed6e76516a39864da1550d9b",
+    "source_tokens": [
+      "<bos>",
+      "Eine",
+      "junge",
+      "blonde",
+      "Frau",
+      "hält",
+      "ein",
+      "weißes",
+      "Seil",
+      "an",
+      "einem",
+      "sonnigen",
+      "Tag",
+      ".",
+      "<eos>"
+    ],
+    "generated_tokens": [
+      "A",
+      "young",
+      "blond",
+      "woman",
+      "holds",
+      "a",
+      "white",
+      "rope",
+      "on",
+      "a",
+      "sunny",
+      "day",
+      ".",
+      "<eos>"
+    ]
+  },
+  {
+    "sample_id": "test:25",
+    "shape": [
+      17,
+      18
+    ],
+    "output": "outputs/final_evaluation/visualizations/attention_heatmap_failure.png",
+    "role": "failure",
+    "selection_reason": "A1整体句法和主要动作正确，但把海绵译成麦克风；与成功例一起展示局部注意力并不保证词义正确。",
+    "prediction_sha256": "a06bfc4d091b5de4aa4fcd99f582745b17cbb0639cf1d3b556e7b6761ed2565e",
+    "image_sha256": "b53010ed254a2e259ab56b556e2892197441deec905e6047f3b56fad78796f72",
+    "source_tokens": [
+      "<bos>",
+      "Eine",
+      "Frau",
+      "in",
+      "einem",
+      "pinken",
+      "Pulli",
+      "und",
+      "einer",
+      "Schürze",
+      "putzt",
+      "einen",
+      "Tisch",
+      "mit",
+      "einem",
+      "Schwamm",
+      ".",
+      "<eos>"
+    ],
+    "generated_tokens": [
+      "A",
+      "woman",
+      "in",
+      "a",
+      "pink",
+      "sweater",
+      "and",
+      "an",
+      "apron",
+      "cleans",
+      "a",
+      "table",
+      "with",
+      "a",
+      "microphone",
+      ".",
+      "<eos>"
+    ]
+  }
+]

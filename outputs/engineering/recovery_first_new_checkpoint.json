@@ -1,0 +1,12 @@
+{
+  "epoch": 27,
+  "next_batch": 454,
+  "global_step": 12258,
+  "best_epoch": 25,
+  "best_metric": {
+    "bleu4": 37.299050903016635,
+    "loss": 1.7891860959783243
+  },
+  "status": "running",
+  "committed_validation_epochs": 26
+}

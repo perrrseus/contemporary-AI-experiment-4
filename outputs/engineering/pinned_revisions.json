@@ -1,0 +1,101 @@
+{
+  "resolved_at_utc": "2026-12-03T12:08:17.526503+00:00",
+  "dataset": {
+    "id": "bentrevett/multi30k",
+    "sha": "4589883f3d09d4ef6361784e03f0ead219836469",
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 2265,
+        "blob_id": "f4f3945bd7150d3e12988485c42da1f8c29c59f8",
+        "lfs": null
+      },
+      {
+        "name": "README.md",
+        "size": 1149,
+        "blob_id": "35e3c821824afd4f512860740462998ec3894bf6",
+        "lfs": null
+      },
+      {
+        "name": "test.jsonl",
+        "size": 156307,
+        "blob_id": "ff23cdf3e1ad4d09cada541f78cfc49410db6ebd",
+        "lfs": null
+      },
+      {
+        "name": "train.jsonl",
+        "size": 4598515,
+        "blob_id": "f173230762dde4c8f478e9f93dddc075fa2a4bb3",
+        "lfs": null
+      },
+      {
+        "name": "val.jsonl",
+        "size": 163562,
+        "blob_id": "d583e2078e7eb1947c2abc8f53e0835720b54c97",
+        "lfs": null
+      }
+    ]
+  },
+  "backbone": {
+    "id": "microsoft/deberta-large-mnli",
+    "sha": "7296194b9009373def4f7c5dad292651e4b5cf4e",
+    "files": [
+      {
+        "name": ".gitattributes",
+        "size": 690,
+        "blob_id": "07f0db3339ad9053dc95b284c4ae14e014efff89",
+        "lfs": null
+      },
+      {
+        "name": "README.md",
+        "size": 3907,
+        "blob_id": "288be9cdccb273b8cacdad772d49d10822e28ef9",
+        "lfs": null
+      },
+      {
+        "name": "bpe_encoder.bin",
+        "size": 3917897,
+        "blob_id": "e5c17104b2623354887315f7432acfcd355b251e",
+        "lfs": {
+          "size": 3917897,
+          "sha256": "e7c6f9eecb461c01e09c00656ccf3e27944b9e74bfe29e51632b13d3cd9d6c8e",
+          "pointer_size": 132
+        }
+      },
+      {
+        "name": "config.json",
+        "size": 729,
+        "blob_id": "6c9d2ed40c51a61de316577d0defa29b2c6c2c3b",
+        "lfs": null
+      },
+      {
+        "name": "merges.txt",
+        "size": 456318,
+        "blob_id": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+        "lfs": null
+      },
+      {
+        "name": "pytorch_model.bin",
+        "size": 1624928186,
+        "blob_id": "87286ed86491bfd8f638dabc2733e7b6839cea36",
+        "lfs": {
+          "size": 1624928186,
+          "sha256": "3abd875c9e6dd137a689a1fa1a433f0c2d6bc7462afc42a0095878f88f23be87",
+          "pointer_size": 135
+        }
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size": 52,
+        "blob_id": "efd16ae3cb656c5ffd4d21193daf24794aafb0d7",
+        "lfs": null
+      },
+      {
+        "name": "vocab.json",
+        "size": 898825,
+        "blob_id": "c3972d7e638fc3560500bc0bd5bd2d18291eb79e",
+        "lfs": null
+      }
+    ]
+  }
+}

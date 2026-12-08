@@ -1,0 +1,128 @@
+{
+  "python": [
+    {
+      "ProcessId": 32124,
+      "CommandLine": "\"[LOCAL_PATH]\"  \"[LOCAL_PATH]\" notebook 10245501455_毛浩然_实验作业2.ipynb"
+    },
+    {
+      "ProcessId": 6848,
+      "CommandLine": "\"[LOCAL_PATH]\"  \"[LOCAL_PATH]\" 10245501455_毛浩然_实验作业2.ipynb"
+    },
+    {
+      "ProcessId": 24600,
+      "CommandLine": "[LOCAL_PATH] -m ipykernel_launcher -f [LOCAL_PATH]"
+    }
+  ],
+  "disk": {
+    "Used": 354506477568,
+    "Free": 74991296512
+  },
+  "os": {
+    "TotalVisibleMemorySize": 16478072,
+    "FreePhysicalMemory": 4868412,
+    "TotalVirtualMemorySize": 44024540,
+    "FreeVirtualMemory": 22465344
+  },
+  "pagefiles": [
+    {
+      "Name": "[LOCAL_PATH]",
+      "AllocatedBaseSize": 26900,
+      "CurrentUsage": 1068,
+      "PeakUsage": 23769
+    }
+  ],
+  "events": [
+    {
+      "TimeCreated": "2026-12-05T03:12:14.6423787+08:00",
+      "Message": "Windows 成功诊断出虚拟内存不足的情况。以下程序使用了大部分虚拟内存: python.exe (30248) 使用了 47748612096 字节；python.exe (24600) 使用了 1784147968 字节；chrome.exe (21224) 使用了 470134784 字节。"
+    },
+    {
+      "TimeCreated": "2026-12-05T03:07:14.6420856+08:00",
+      "Message": "Windows 成功诊断出虚拟内存不足的情况。以下程序使用了大部分虚拟内存: python.exe (30248) 使用了 47320416256 字节；python.exe (24600) 使用了 1784147968 字节；chrome.exe (21224) 使用了 476823552 字节。"
+    },
+    {
+      "TimeCreated": "2026-12-05T02:58:52.5725805+08:00",
+      "Message": "Windows 成功诊断出虚拟内存不足的情况。以下程序使用了大部分虚拟内存: python.exe (30248) 使用了 46567841792 字节；python.exe (24600) 使用了 1784147968 字节；chrome.exe (21224) 使用了 471363584 字节。"
+    },
+    {
+      "TimeCreated": "2026-12-04T21:36:44.8549776+08:00",
+      "Message": "Windows 成功诊断出虚拟内存不足的情况。以下程序使用了大部分虚拟内存: python.exe (199108) 使用了 31384559616 字节；explorer.exe (169036) 使用了 973377536 字节；QQMusic.exe (170320) 使用了 875204608 字节。"
+    }
+  ],
+  "at": "2026-12-05T13:23:14.1281416+08:00",
+  "processes": [
+    {
+      "Name": "python",
+      "Id": 24600,
+      "WorkingSet64": 2871296,
+      "PrivateMemorySize64": 1784147968
+    },
+    {
+      "Name": "chrome",
+      "Id": 21224,
+      "WorkingSet64": 620032000,
+      "PrivateMemorySize64": 653570048
+    },
+    {
+      "Name": "ChatGPT",
+      "Id": 2236,
+      "WorkingSet64": 414765056,
+      "PrivateMemorySize64": 431304704
+    },
+    {
+      "Name": "HipsDaemon",
+      "Id": 11700,
+      "WorkingSet64": 176574464,
+      "PrivateMemorySize64": 428883968
+    },
+    {
+      "Name": "chrome",
+      "Id": 5756,
+      "WorkingSet64": 312553472,
+      "PrivateMemorySize64": 426098688
+    },
+    {
+      "Name": "explorer",
+      "Id": 11888,
+      "WorkingSet64": 229048320,
+      "PrivateMemorySize64": 421445632
+    },
+    {
+      "Name": "steamwebhelper",
+      "Id": 23280,
+      "WorkingSet64": 227401728,
+      "PrivateMemorySize64": 332197888
+    },
+    {
+      "Name": "dwm",
+      "Id": 2384,
+      "WorkingSet64": 177741824,
+      "PrivateMemorySize64": 311091200
+    },
+    {
+      "Name": "ChatGPT",
+      "Id": 18668,
+      "WorkingSet64": 222117888,
+      "PrivateMemorySize64": 307580928
+    },
+    {
+      "Name": "QQ",
+      "Id": 22040,
+      "WorkingSet64": 88236032,
+      "PrivateMemorySize64": 281579520
+    },
+    {
+      "Name": "msedge",
+      "Id": 21824,
+      "WorkingSet64": 213889024,
+      "PrivateMemorySize64": 277921792
+    },
+    {
+      "Name": "LZTray",
+      "Id": 19556,
+      "WorkingSet64": 84185088,
+      "PrivateMemorySize64": 262488064
+    }
+  ],
+  "automatic": true
+}

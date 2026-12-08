@@ -1,0 +1,36 @@
+{
+  "entry_point_help": {
+    "data.py": true,
+    "train.py": true,
+    "evaluate.py": true,
+    "analyze.py": true,
+    "select_config.py": true,
+    "preflight.py": true,
+    "progress.py": true
+  },
+  "verified_requirements": {
+    "torch": "2.11.0",
+    "numpy": "2.4.0",
+    "PyYAML": "6.0.3",
+    "sacremoses": "0.2.0",
+    "sacrebleu": "2.6.0",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "transformers": "4.57.6",
+    "datasets": "5.0.1",
+    "huggingface-hub": "0.36.2",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "matplotlib": "3.10.8",
+    "filelock": "3.25.2",
+    "pytest": "9.1.1"
+  },
+  "forbidden_transformer_modules_found": false,
+  "source_files_sha256": {
+    "实验报告模板.docx": "b781420f59c513532b1d17384fb8bc5a3f10b887a6367651c52f0bcfd0a7009d",
+    "当代人工智能作业四.pdf": "adbb70f56959f747032044dd70850a85993835cc752401ccbc24b8064bbe64c7"
+  },
+  "formal_training_started": false,
+  "dataset_downloaded": false,
+  "bert_weights_loaded": false
+}

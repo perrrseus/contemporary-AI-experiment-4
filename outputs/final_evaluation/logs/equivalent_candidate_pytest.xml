@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="8" time="2.280" timestamp="2026-12-06T20:20:55.550323+08:00" hostname="perrrseus"><testcase classname="code.tests.test_decode.DecodeTests" name="test_beam_finds_better_path_than_greedy" time="0.124" /><testcase classname="code.tests.test_decode.DecodeTests" name="test_bos_pad_forbidden_but_probabilities_not_renormalized" time="0.061" /><testcase classname="code.tests.test_decode.DecodeTests" name="test_eos_candidates_are_retained_and_never_expanded" time="0.066"><failure message="AssertionError: (4, 5) not found in [()]">self = &lt;test_decode.DecodeTests testMethod=test_eos_candidates_are_retained_and_never_expanded&gt;
+
+    def test_eos_candidates_are_retained_and_never_expanded(self):
+        # The best finished path is created first; later paths must not overwrite it.
+        model = ToyDecoder({(): {3: .6, 4: .4}, (4,): {3: .5, 5: .5}, (4, 5): {3: 1.0}})
+        result = generate(model, self.src, self.lengths, beam_width=3, max_length=3, alpha=0.0)
+        self.assertEqual(result.tokens, [3])
+        self.assertTrue(result.ended)
+&gt;       self.assertIn((4, 5), model.calls)
+E       AssertionError: (4, 5) not found in [()]
+
+code\tests\test_decode.py:68: AssertionError</failure></testcase><testcase classname="code.tests.test_decode.DecodeTests" name="test_greedy_does_not_keep_a_low_probability_eos_side_branch" time="0.064" /><testcase classname="code.tests.test_decode.DecodeTests" name="test_length_normalization_and_eos_length_convention" time="0.060" /><testcase classname="code.tests.test_decode.DecodeTests" name="test_maximum_length_and_attention_rows_follow_generated_prefix" time="0.084" /><testcase classname="code.tests.test_decode.DecodeTests" name="test_mode_restored_and_invalid_inputs_rejected" time="0.070" /><testcase classname="code.tests.test_decode.DecodeTests" name="test_three_models_share_interface_and_beam_one_matches_greedy" time="0.458" /></testsuite></testsuites>

@@ -1,0 +1,25 @@
+{
+  "models": {
+    "gru": {
+      "embedding": 3648000,
+      "body": 2365440,
+      "output": 1731153,
+      "total": 7744593
+    },
+    "transformer": {
+      "embedding": 3648000,
+      "body": 2636800,
+      "output": 1599825,
+      "total": 7884625
+    },
+    "gru_attention": {
+      "embedding": 3648000,
+      "body": 2365440,
+      "output": 1862225,
+      "total": 7875665
+    }
+  },
+  "base_relative_difference": 0.018081260048139394,
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "comparison": "current model config versus bundled base configs"
+}

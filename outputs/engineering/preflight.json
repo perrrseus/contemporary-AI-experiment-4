@@ -1,0 +1,53 @@
+{
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "executable": ".venv/Scripts/python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cpu",
+  "torch_cuda_build": null,
+  "cuda_available": false,
+  "vocabulary_provenance": {
+    "kind": "explicit vocabulary-size fixture; NOT actual Multi30k vocabulary sizes"
+  },
+  "source_vocab_size": 8000,
+  "target_vocab_size": 6000,
+  "parameters": {
+    "gru": {
+      "embedding": 3584000,
+      "body": 2365440,
+      "output": 1673328,
+      "total": 7622768
+    },
+    "transformer": {
+      "embedding": 3584000,
+      "body": 2636800,
+      "output": 1542000,
+      "total": 7762800
+    },
+    "gru_attention": {
+      "embedding": 3584000,
+      "body": 2365440,
+      "output": 1804400,
+      "total": 7753840
+    }
+  },
+  "base_relative_difference": 0.018370229816780465,
+  "attention_extra_parameters": 131072,
+  "versions": {
+    "numpy": "2.4.0",
+    "torch": "2.11.0",
+    "PyYAML": "6.0.3",
+    "pytest": "9.1.1",
+    "matplotlib": "3.10.8",
+    "sacremoses": "0.2.0",
+    "sacrebleu": "2.6.0",
+    "rouge-score": "0.1.2",
+    "bert-score": "0.3.13",
+    "transformers": "4.57.6",
+    "datasets": "5.0.1",
+    "huggingface-hub": "0.36.2",
+    "filelock": "3.25.2"
+  },
+  "bert_backbone_weights_loaded": false,
+  "bert_dependencies_importable": true,
+  "bert_default_layer": 18
+}

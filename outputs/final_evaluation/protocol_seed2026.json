@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "data_fingerprint": "e80b8576db014ecfa21dd501d600050ab73fadff7defea2016964fb99ce2d0c7",
+  "max_length": 80,
+  "alpha": 0.6,
+  "conditions": [
+    {
+      "model": "gru",
+      "checkpoint_sha256": "f3114993d686b8e2773cfbcade5d480f198e692fddbb0e0a26df0e6c784e8811",
+      "beam_width": 1,
+      "seed": 2026
+    },
+    {
+      "model": "gru_attention",
+      "checkpoint_sha256": "636b3ef1fcae9f1894dce0424c7657ecb1f214ef0e3cd7404196e324364629a4",
+      "beam_width": 1,
+      "seed": 2026
+    },
+    {
+      "model": "transformer",
+      "checkpoint_sha256": "f5525c1c0bbf5eaed7e9396b18d36f9f9a23120ab322be561507ec668d8c77d5",
+      "beam_width": 1,
+      "seed": 2026
+    }
+  ],
+  "validation_evidence": [
+    {
+      "path": "outputs/final_evaluation/validation/greedy/G4_b1/metrics.json",
+      "sha256": "5881ce3c075adcdcb8df17288a04cd619bc271a0cd30839fe6bebae9686e4391"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/greedy/A2_b1/metrics.json",
+      "sha256": "587838033f18070be57574b9560a859267d71bebf0eb74345faee8d01052bed9"
+    },
+    {
+      "path": "outputs/final_evaluation/validation/greedy/T4_b1/metrics.json",
+      "sha256": "d235ee9c22a45cfecba48ebd3147650a8e98b680cb2f7cd4d868749b2c7a0f8f"
+    }
+  ],
+  "recommended_width_by_validation": {
+    "gru": 1,
+    "transformer": 1,
+    "gru_attention": 1
+  }
+}

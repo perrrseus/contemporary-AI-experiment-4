@@ -1,0 +1,73 @@
+{
+  "checked_at_utc": "2026-12-03T14:00:42.387561+00:00",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "model_id": "microsoft/deberta-large-mnli",
+  "model_revision": "7296194b9009373def4f7c5dad292651e4b5cf4e",
+  "config_loaded_revision": "7296194b9009373def4f7c5dad292651e4b5cf4e",
+  "tokenizer_class": "DebertaTokenizer",
+  "offline": true,
+  "artificial_sentence_pairs": 3,
+  "candidates": [
+    "A man is riding a bicycle.",
+    "Two dogs are running through the grass.",
+    "A child holds a red ball."
+  ],
+  "references": [
+    "A person rides a bike.",
+    "Two dogs run on the grass.",
+    "A child is holding a red ball."
+  ],
+  "device": "cuda",
+  "call_kwargs": {
+    "model_type": "microsoft/deberta-large-mnli",
+    "lang": "en",
+    "verbose": true
+  },
+  "library_defaults": {
+    "model_type": null,
+    "num_layers": null,
+    "verbose": false,
+    "idf": false,
+    "device": null,
+    "batch_size": 64,
+    "nthreads": 4,
+    "all_layers": false,
+    "lang": null,
+    "return_hash": false,
+    "rescale_with_baseline": false,
+    "baseline_path": null,
+    "use_fast_tokenizer": false
+  },
+  "automatically_selected_layer": 18,
+  "precision": [
+    0.8474347591400146,
+    0.9072251915931702,
+    0.9870592951774597
+  ],
+  "recall": [
+    0.8776708245277405,
+    0.9410669207572937,
+    0.960031270980835
+  ],
+  "f1": [
+    0.8622878193855286,
+    0.9238362908363342,
+    0.9733576774597168
+  ],
+  "average_f1": 0.9198272824287415,
+  "all_values_finite": true,
+  "total_load_and_score_seconds": 14.55178129998967,
+  "gpu_oom_before_cpu_fallback": null,
+  "peak_cuda_allocated_bytes": 1284473856,
+  "peak_cuda_reserved_bytes": 1296039936,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "bert-score": "0.3.13",
+    "huggingface-hub": "0.36.2"
+  },
+  "real_dataset_evaluated": false,
+  "training_performed": false,
+  "cuda_allocated_after_release_bytes": 9568256,
+  "cuda_reserved_after_release_bytes": 23068672
+}

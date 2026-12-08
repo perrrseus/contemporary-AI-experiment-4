@@ -1,0 +1,71 @@
+{
+  "model_id": "microsoft/deberta-large-mnli",
+  "revision": "7296194b9009373def4f7c5dad292651e4b5cf4e",
+  "download_started_at_utc": "2026-12-03T13:53:15.405039+00:00",
+  "verified_at_utc": "2026-12-03T13:56:58.098067+00:00",
+  "cache_home": ".cache/huggingface",
+  "snapshot": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/.gitattributes",
+      "size": 690,
+      "sha256": "98cf30ae2568ea1d18641cc0d1d9a2f9041cc43aea81f5d719654abd9e290e0d",
+      "verification": "Git blob SHA1 and byte size match"
+    },
+    {
+      "name": "README.md",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/README.md",
+      "size": 3907,
+      "sha256": "deda4c72028293805919b91a668cfd784b6f45bec58172c4a2badb39ea41500b",
+      "verification": "Git blob SHA1 and byte size match"
+    },
+    {
+      "name": "bpe_encoder.bin",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/bpe_encoder.bin",
+      "size": 3917897,
+      "sha256": "e7c6f9eecb461c01e09c00656ccf3e27944b9e74bfe29e51632b13d3cd9d6c8e",
+      "verification": "Hub LFS SHA256 and byte size match"
+    },
+    {
+      "name": "config.json",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/config.json",
+      "size": 729,
+      "sha256": "d9f6829f2e13bdb4743f97bd4c0866412b91129bfa0195cdd0414d836cc6f130",
+      "verification": "Git blob SHA1 and byte size match"
+    },
+    {
+      "name": "merges.txt",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/merges.txt",
+      "size": 456318,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+      "verification": "Git blob SHA1 and byte size match"
+    },
+    {
+      "name": "pytorch_model.bin",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/pytorch_model.bin",
+      "size": 1624928186,
+      "sha256": "3abd875c9e6dd137a689a1fa1a433f0c2d6bc7462afc42a0095878f88f23be87",
+      "verification": "Hub LFS SHA256 and byte size match"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/tokenizer_config.json",
+      "size": 52,
+      "sha256": "052b1ce2b5b3bf119a72dee8cbb2de441dd4ff8f2255be61cd8aa63fb24d8149",
+      "verification": "Git blob SHA1 and byte size match"
+    },
+    {
+      "name": "vocab.json",
+      "path": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/snapshots/7296194b9009373def4f7c5dad292651e4b5cf4e/vocab.json",
+      "size": 898825,
+      "sha256": "ef13b2af772bf95f74e5512265bbe22b786bf25861df22d9f19fde0b3937fdea",
+      "verification": "Git blob SHA1 and byte size match"
+    }
+  ],
+  "all_files_verified": true,
+  "main_ref": ".cache/huggingface/hub/models--microsoft--deberta-large-mnli/refs/main",
+  "offline_loading": "Use HF_HOME at this cache and HF_HUB_OFFLINE=1; refs/main is pinned to the verified SHA.",
+  "weights_loaded": false,
+  "real_dataset_evaluated": false
+}

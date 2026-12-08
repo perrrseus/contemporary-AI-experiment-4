@@ -1,0 +1,18 @@
+# Verified GPU runtime: Python 3.13.2, torch 2.11.0+cu128; full build pinned in requirements-lock.txt.
+# Install a matching CUDA torch wheel FIRST in a clean GPU venv; ==2.11.0 also accepts +cu128.
+torch==2.11.0
+numpy==2.4.0
+PyYAML==6.0.3
+sacremoses==0.2.0
+sacrebleu==2.6.0
+rouge-score==0.1.2
+bert-score==0.3.13
+transformers==4.57.6
+datasets==5.0.1
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+matplotlib==3.10.8
+filelock==3.25.2
+pytest==9.1.1
+

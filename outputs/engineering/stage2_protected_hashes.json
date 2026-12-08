@@ -1,0 +1,16 @@
+{
+  "code/models/attention.py": "7f07e50b404bd5aac98573c1ce3f8917ee3df3373e78322263d47d890df19283",
+  "code/models/gru.py": "709d11848fea2b9c282053b887ad2fd95a4ee3ea0c4c36be2ce6260574ed4601",
+  "code/models/gru_attention.py": "27c963cf2e3f5e6ce6c1ce403eac6e1034c3ce829715aff24cd889055c630cb4",
+  "code/models/transformer.py": "89fa65c9be787745b182b06dd1ef05b9d2e6508bd18d7cf049c5ba068a3dc486",
+  "code/models/__init__.py": "823627bba46eeca0d3d612e0456d733e91ce40b27ca51093247381213549bf30",
+  "code/configs/experiments.yaml": "1ec21db63cd0a2a2b96414ebba8254a3ab48f149d93aa64de46389d3dc13990f",
+  "code/configs/gru.yaml": "9add91268f6dd4984b6550aef90ae5bcf12c406974077233971cced9e3254951",
+  "code/configs/gru_attention.yaml": "e745bac1ed04bcf0d48fe3db1f9be7c4c862ecde2ef19908f87f90f7e2acc10d",
+  "code/configs/transformer.yaml": "e22c6f040fa98c72335bc3005052c58aba6c6cec6433a61871691326e62d970d",
+  "code/train.py": "b298f4d402fca0f5875872c6cc57059cc0c074edd6f0eb52411d5345416ab9f0",
+  "code/data.py": "7163c39865ad20cf4caf943ff36f04886612ca8137872aa2b409d83da384cdbc",
+  "code/checkpoint.py": "c5e72889f09f11407088f950854d542e2cf4b3541f6114ad4f88209169ca0403",
+  "实验报告模板.docx": "b781420f59c513532b1d17384fb8bc5a3f10b887a6367651c52f0bcfd0a7009d",
+  "当代人工智能作业四.pdf": "adbb70f56959f747032044dd70850a85993835cc752401ccbc24b8064bbe64c7"
+}
